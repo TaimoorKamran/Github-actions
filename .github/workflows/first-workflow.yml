@@ -3,8 +3,21 @@ name: First Workflow
 on: push
 
 jobs:
-  test:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Simple hello world
         run: echo "Hello world"
+
+  test:
+  runs-on: ubuntu-latest
+  steps:
+    - name: Simple hello world
+      run: echo "Hello world"
+
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Simple hello world
+        run: echo "Hello world"
+
