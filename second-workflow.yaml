@@ -1,0 +1,13 @@
+name: Second Workflow
+
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello world"
+      - run: touch abc.txt
+      - run: echo "We're leanring github actions" > abc.txt
+      - run: cat abc.txt
+      - run: echo "job finished"
